@@ -1,0 +1,1 @@
+// diferent types of data types in c takes different types of bits
